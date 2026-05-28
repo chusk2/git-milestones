@@ -18,3 +18,11 @@
 ## Restore
 - git restore <file> (restore file to commited version)
 - git restore --staged <file> (remove from staging area)
+
+# Diff
+- compare files usind git diff <file>
+- compare branches using git diff <branch1> <branch2>
+
+# Switch
+- git switch
+- git switch -c <new_branch>
