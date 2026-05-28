@@ -78,3 +78,8 @@ After finding the deleted commit, I have several options:
 # Working with remote repositories
 - git remote add origin ...
 - git push -u origin main
+
+
+## Use of tags
+- git tag v1.0
+- git tag -a (annotated) v1.0 -m (message)
