@@ -58,3 +58,7 @@ If I try to switch to a different branch, that has a commited version that diffe
 If I forgot to make some additional changes or add a file, I can simply add it and then use *git commit --amend --no-edit* to add the file to the previous commit. *--no-edit* keeps the message of the previous commit.
 - git commit --amend --no-edit
 
+## Reverting commits
+- git revert <commit hash>
+- git revert HEAD (reverts the last commit, creating a new commit that reverts the changes applied in the reverted commit.
+
