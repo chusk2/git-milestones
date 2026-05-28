@@ -74,3 +74,7 @@ After finding the deleted commit, I have several options:
 
 # Cherry picking a commit from another branch
 - git cherry-pick <hash>
+
+# Working with remote repositories
+- git remote add origin ...
+- git push -u origin main
