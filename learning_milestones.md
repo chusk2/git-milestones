@@ -18,5 +18,3 @@
 ## Restore
 - git restore <file> (restore file to commited version)
 - git restore --staged <file> (remove from staging area)
-
-
