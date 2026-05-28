@@ -72,3 +72,5 @@ After finding the deleted commit, I have several options:
 1. Cherry pick it: *git cherry-pick HEAD@{1}* or *git cherry-pick <hash>
 2. Create a new branch from that commit. This will create the new branch with the working directory in the same state of the deleted commit. Switch back to main (or wherever you want to apply the lost commit) and then merge the branch created from the lost commit.
 
+# Cherry picking a commit from another branch
+- git cherry-pick <hash>
