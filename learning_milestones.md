@@ -52,3 +52,9 @@ If I try to switch to a different branch, that has a commited version that diffe
 - git stash (basic)
 - git stach push -m "message" (add a message)
 - git stash pop (remove from stash stack and apply change to working directory)
+
+## Amending a commit
+- git commit --amend
+If I forgot to make some additional changes or add a file, I can simply add it and then use *git commit --amend --no-edit* to add the file to the previous commit. *--no-edit* keeps the message of the previous commit.
+- git commit --amend --no-edit
+
