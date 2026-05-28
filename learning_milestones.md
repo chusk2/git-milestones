@@ -46,9 +46,8 @@ If there are no conflicts, the commits will be placed after the last commit of t
   2. git commit
 
 ## Commit before switching
-
+When I switch to a branch, the working directory will be populated with the commited version of the files.
+If I try to switch to a different branch, that has a commited version that differs from the current working version, a warning will be raised. The options are to commmit or stash the changes prior to switching branches. 
 - git stash (basic)
 - git stach push -m "message" (add a message)
 - git stash pop (remove from stash stack and apply change to working directory)
-
-*git stash* me está costando entender!!
