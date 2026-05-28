@@ -50,3 +50,5 @@ If there are no conflicts, the commits will be placed after the last commit of t
 - git stash (basic)
 - git stach push -m "message" (add a message)
 - git stash pop (remove from stash stack and apply change to working directory)
+
+*git stash* me está costando entender!!
