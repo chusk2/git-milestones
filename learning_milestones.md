@@ -35,3 +35,13 @@
 - git config alias.log1l "log --oneline"
 - git config alias.logg "log --oneline --all --graph"
 
+## Fast forward merge
+- git merge <branch>
+If there are no conflicts, the commits will be placed after the last commit of the source branch.
+
+## Solving conflicts
+- solve conflict using editor
+- after solved conflict:
+  1. git add <conflictive_file>
+  2. git commit
+
