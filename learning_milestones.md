@@ -45,3 +45,7 @@ If there are no conflicts, the commits will be placed after the last commit of t
   1. git add <conflictive_file>
   2. git commit
 
+## Stashing
+- git stash
+- git stash push -m "message" (save stash with a comment)
+- git stash pop (remove from stash stack and apply changes to working directory)
