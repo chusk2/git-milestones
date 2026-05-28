@@ -26,3 +26,12 @@
 # Switch
 - git switch
 - git switch -c <new_branch>
+
+## Loggin
+- git log --oneline
+- git log --oneline --all --graph
+
+# Alias
+- git config alias.log1l "log --oneline"
+- git config alias.logg "log --oneline --all --graph"
+
