@@ -62,3 +62,13 @@ If I forgot to make some additional changes or add a file, I can simply add it a
 - git revert <commit hash>
 - git revert HEAD (reverts the last commit, creating a new commit that reverts the changes applied in the reverted commit.
 
+## Reset commits
+- git reset --soft
+- git reset --hard HEAD~1
+
+# Finding deleted commits
+- git reflog
+After finding the deleted commit, I have several options:
+1. Cherry pick it: *git cherry-pick HEAD@{1}* or *git cherry-pick <hash>
+2. Create a new branch from that commit. This will create the new branch with the working directory in the same state of the deleted commit. Switch back to main (or wherever you want to apply the lost commit) and then merge the branch created from the lost commit.
+
