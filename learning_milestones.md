@@ -18,3 +18,14 @@
 ## Restore
 - git restore <file> (restore file to commited version)
 - git restore --staged <file> (remove from staging area)
+
+## Fast forward merge
+- git merge <branch>
+If there are no conflicts, the commits will be placed after the last commit of the source branch.
+
+## Solving conflicts
+- solve conflict using editor
+- after solved conflict:
+  1. git add <conflictive_file>
+  2. git commit
+
